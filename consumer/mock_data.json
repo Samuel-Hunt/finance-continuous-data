@@ -1,0 +1,23 @@
+[
+    {
+        "event_id": "a1b2c3d4-e5f6-7890",
+        "symbol": "AAPL",
+        "price": 175.50,
+        "volume": 100,
+        "timestamp": "2026-09-19T14:09:08Z"
+    },
+    {
+        "event_id": "b2c3d4e5-f6a7-8901",
+        "symbol": "MSFT",
+        "price": 420.25,
+        "volume": 75,
+        "timestamp": "2026-09-19T14:09:10Z"
+    },
+    {
+        "event_id": "c3d4e5f6-a7b8-9012",
+        "symbol": "GOOG",
+        "price": 245.80,
+        "volume": 50,
+        "timestamp": "2026-09-19T14:09:12Z"
+    }
+]
