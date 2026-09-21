@@ -36,7 +36,7 @@ try:
             key=generated_payload["symbol"],
             value=generated_payload
         )
-        time.sleep(1)  # Sleep for 1 second before generating the next payload
+        time.sleep(0.1)  # Sleep for 0.1 seconds before generating the next payload
 except KeyboardInterrupt:
     print("Data generation stopped.")
 finally:
