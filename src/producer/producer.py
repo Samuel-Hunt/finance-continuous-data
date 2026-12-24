@@ -26,15 +26,15 @@ try:
     while True:
         generated_payload = {
             "event_id": fake.uuid4(),
-            "symbol": fake.random_element(elements=TICKERS),
+            "ticker": fake.random_element(elements=TICKERS),
             "price": round(random.uniform(100, 2000), 2),
             "volume": random.randint(100, 1000000),
-            "timestamp": datetime.now(timezone.utc).isoformat()
+            "timestamp": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
         producer.send(
             topic=KAFKA_TOPIC,
-            key=generated_payload["symbol"],
-            value=generated_payload
+            key=generated_payload["ticker"],
+            value=generated_payload,
         )
         time.sleep(0.1)  # Sleep for 0.1 seconds before generating the next payload
 except KeyboardInterrupt:
